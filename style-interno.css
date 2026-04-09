@@ -37,6 +37,9 @@
     /*minuscule*/
 }
 
+/*Taille*/
+
+
 /*Largeurs*/
 
 .width100 {
@@ -63,11 +66,19 @@
     width: 20%;
 }
 
+.width10{
+    width: 10px;
+}
+
 /*Flex box*/
 
 .flex {
     display: flex;
     flex-wrap: wrap;
+}
+
+.flex-direction{
+    flex-direction: column;
 }
 
 .space-between {
@@ -77,13 +88,39 @@
 .align-center {
     align-items: center;
 }
+.txt-center{
+text-align: center;
+}
+.flex-end{
+    justify-content: flex-end;
+}
+
+.align-item-up{
+    align-items: flex-start;
+}
+.align-content{
+align-content: flex-start;
+}
+
+.align-bot{
+align-items: flex-end;
+}
 
 .justify-center {
     justify-content: center;
 }
 
+.justify-content{
+    justify-content: flex-end;
+}
+
+
 .space-around{
     justify-content: space-around;
+}
+
+.colonne{
+    flex-direction: column;
 }
 
 .gap8 {
@@ -99,6 +136,12 @@
 }
 
 /*margin et padding*/
+
+
+
+.margin1040{
+    margin: 10px 40px;
+}
 
 .margin-top-16 {
     margin-top: 16px;
@@ -124,6 +167,10 @@
     padding-top: 16px;
 }
 
+.padding-top-32{
+    padding-top: 32px;
+}
+
 .padding-bot-32 {
     padding-bottom: 32px;
 }
@@ -141,14 +188,28 @@
 .card {
     width: 20%;
     background-color: white;
-    border-radius: 10px;
+    border-radius: 20px;
+    padding: 8px;
+    margin-bottom: 50px;
+}
+
+.card2{
+    background-color: white;
+    border-radius: 20px;
     padding: 8px;
 }
 
 /*couleur*/
 
+.bg-bleu-fonce{
+    background-color: #292F36;
+}
+
 .bg-beige{
     background-color: #F4F0EC;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: auto;
 }
 
 .bg-black{
@@ -159,9 +220,14 @@
     color: black;
 }
 
+.beige{
+    color: #F4F0EC;
+}
+
 .blanc-txt{
 color: white;
 }
+
 
 /*bouton*/
 
@@ -174,3 +240,23 @@ color: white;
 .radius8{
     border-radius: 8px;
 }
+
+.radius50{
+    border-radius: 50px;
+}
+
+/*background-image*/
+
+.bg-image{
+background-image: url(asset/assets/Banner.jpg);
+background-size: cover;
+background-repeat: no-repeat;
+height: 100dvh;
+}
+
+/*bordure*/
+
+.img-radius{
+    border-radius: 0px 100px 0px 100px;
+}
+
